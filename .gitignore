@@ -1,0 +1,24 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.brf
+*.fls
+*.fdb_latexmk
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.pdfsync
+
+# Keep the final PDF if you want, but usually, we ignore it and only track source code
+# Uncomment the next line if you DO NOT want the PDF on GitHub
+# *.pdf
+
+# VS Code specific
+.vscode/
